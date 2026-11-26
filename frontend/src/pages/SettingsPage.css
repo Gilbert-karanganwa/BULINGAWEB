@@ -1,0 +1,378 @@
+
+.settings-page {
+  width: 100%;
+  padding: 24px;
+  color: #263449;
+}
+
+.settings-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.settings-heading h2 {
+  margin: 0 0 7px;
+  color: #172b4d;
+  font-size: 25px;
+}
+
+.settings-heading p {
+  margin: 0;
+  color: #78869a;
+  font-size: 14px;
+}
+
+.settings-heading-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 12px;
+  background: #eaf2ff;
+  color: #2563c7;
+  font-size: 24px;
+}
+
+.settings-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #e9f8ef;
+  color: #21834b;
+  font-size: 14px;
+}
+
+.settings-layout {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.settings-sidebar,
+.settings-content {
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(20, 40, 70, 0.04);
+}
+
+.settings-sidebar {
+  padding: 20px 14px;
+}
+
+.settings-sidebar h3 {
+  margin: 0 0 18px 8px;
+  color: #8491a4;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.settings-sidebar button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 13px 12px;
+  margin-bottom: 7px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #64748b;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.settings-sidebar button:hover {
+  background: #f3f6fb;
+  color: #2563c7;
+}
+
+.settings-sidebar button.active {
+  background: #eaf2ff;
+  color: #2563c7;
+  font-weight: 600;
+}
+
+.settings-sidebar button span {
+  font-size: 18px;
+}
+
+.settings-content {
+  min-height: 430px;
+  padding: 28px;
+}
+
+.settings-section-title {
+  padding-bottom: 22px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.settings-section-title h3 {
+  margin: 0 0 8px;
+  color: #1d3557;
+  font-size: 19px;
+}
+
+.settings-section-title p {
+  margin: 0;
+  color: #8793a5;
+  font-size: 13px;
+}
+
+/* Administrator profile */
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 10px 0 25px;
+}
+
+.admin-profile-preview {
+  display: grid;
+  flex-shrink: 0;
+  width: 112px;
+  height: 112px;
+  overflow: hidden;
+  place-items: center;
+  border: 4px solid #eaf2ff;
+  border-radius: 50%;
+  background: #2563c7;
+  color: #fff;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.admin-profile-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.admin-profile-info h3 {
+  margin: 0 0 7px;
+  color: #1d3557;
+  font-size: 19px;
+}
+
+.admin-profile-info p {
+  margin: 0 0 10px;
+  color: #78869a;
+  font-size: 14px;
+}
+
+.profile-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #e9f8ef;
+  color: #21834b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.profile-upload {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 0;
+  border-top: 1px solid #edf0f5;
+}
+
+.profile-upload label {
+  color: #46566d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profile-upload input {
+  width: 100%;
+  max-width: 420px;
+  padding: 12px;
+  border: 1px dashed #b8c7da;
+  border-radius: 8px;
+  background: #f8faff;
+  font-size: 13px;
+}
+
+.profile-upload p {
+  margin: 0;
+  color: #8793a5;
+  font-size: 12px;
+}
+
+.profile-upload .settings-error {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+/* Forms */
+
+.settings-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.settings-field.full {
+  grid-column: 1 / -1;
+}
+
+.settings-field label {
+  color: #46566d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-field input,
+.settings-field select,
+.settings-field textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+  outline: none;
+  background: #fff;
+  color: #263449;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.settings-field input:focus,
+.settings-field select:focus,
+.settings-field textarea:focus {
+  border-color: #3978d5;
+  box-shadow: 0 0 0 3px rgba(57, 120, 213, 0.1);
+}
+
+.settings-field textarea {
+  resize: vertical;
+}
+
+/* Action buttons */
+
+.settings-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  padding-top: 25px;
+  margin-top: 25px;
+  border-top: 1px solid #edf0f5;
+}
+
+.settings-actions button {
+  padding: 11px 17px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.settings-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.settings-reset-btn {
+  border: 1px solid #dce3ed;
+  background: #fff;
+  color: #64748b;
+}
+
+.settings-reset-btn:hover {
+  background: #f5f7fa;
+}
+
+.settings-save-btn {
+  border: 1px solid #2563c7;
+  background: #2563c7;
+  color: #fff;
+}
+
+.settings-save-btn:hover:not(:disabled) {
+  background: #1d4fa5;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+  .settings-page {
+    padding: 16px;
+  }
+
+  .settings-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-sidebar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .settings-sidebar h3 {
+    width: 100%;
+  }
+
+  .settings-sidebar button {
+    width: auto;
+    margin: 0;
+  }
+}
+
+@media (max-width: 550px) {
+  .settings-content {
+    padding: 19px;
+  }
+
+  .settings-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-field.full {
+    grid-column: auto;
+  }
+
+  .settings-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .settings-actions button {
+    width: 100%;
+  }
+
+  .settings-sidebar button {
+    flex: 1 1 100%;
+  }
+
+  .admin-profile {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .admin-profile-preview {
+    width: 85px;
+    height: 85px;
+    font-size: 28px;
+  }
+}

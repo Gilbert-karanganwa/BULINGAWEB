@@ -1,0 +1,846 @@
+
+/* =========================================
+   BULINGA TSS - CLASSES MANAGEMENT
+========================================= */
+
+.btss-classes {
+    --bc-primary: #2563eb;
+    --bc-primary-dark: #1d4ed8;
+    --bc-text: #172033;
+    --bc-muted: #718096;
+    --bc-border: #e6eaf0;
+    --bc-background: #f5f7fb;
+    --bc-white: #ffffff;
+
+    width: 100%;
+    color: var(--bc-text);
+    animation: bcFadeIn 0.35s ease;
+}
+
+@keyframes bcFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.btss-classes .bc-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.btss-classes .bc-eyebrow {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--bc-primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.btss-classes .bc-page-header h2 {
+    margin: 0;
+    color: var(--bc-text);
+    font-size: clamp(23px, 3vw, 30px);
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.btss-classes .bc-page-header p {
+    margin: 8px 0 0;
+    color: var(--bc-muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btss-classes .bc-primary-btn,
+.btss-classes .bc-secondary-btn,
+.btss-classes .bc-change-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    min-height: 43px;
+    padding: 11px 17px;
+    border: 0;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btss-classes .bc-primary-btn {
+    color: white;
+    background: var(--bc-primary);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.17);
+}
+
+.btss-classes .bc-primary-btn:hover {
+    background: var(--bc-primary-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.23);
+}
+
+.btss-classes .bc-secondary-btn {
+    color: #475569;
+    background: #eef2f7;
+}
+
+.btss-classes .bc-secondary-btn:hover {
+    background: #e2e8f0;
+}
+
+.btss-classes .bc-change-btn {
+    width: 100%;
+    color: white;
+    background: #172f59;
+}
+
+.btss-classes .bc-change-btn:hover:not(:disabled) {
+    background: #24477e;
+    transform: translateY(-1px);
+}
+
+.btss-classes button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* =========================================
+   ALERT MESSAGES
+========================================= */
+
+.btss-classes .bc-alert {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btss-classes .bc-alert span {
+    flex: 1;
+}
+
+.btss-classes .bc-alert button {
+    display: grid;
+    place-items: center;
+    padding: 4px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.btss-classes .bc-alert-success {
+    color: #167344;
+    background: #ecfdf3;
+    border-color: #c5f0d5;
+}
+
+.btss-classes .bc-alert-error {
+    color: #b42318;
+    background: #fff1f0;
+    border-color: #ffd4d0;
+}
+
+/* =========================================
+   STATISTICS CARDS
+========================================= */
+
+.btss-classes .bc-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.btss-classes .bc-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 21px 18px;
+    background: var(--bc-white);
+    border: 1px solid var(--bc-border);
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(20, 35, 60, 0.035);
+    transition: 0.2s ease;
+}
+
+.btss-classes .bc-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(20, 35, 60, 0.07);
+}
+
+.btss-classes .bc-stat-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 47px;
+    height: 47px;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.btss-classes .bc-blue {
+    color: #2563eb;
+    background: #eaf1ff;
+}
+
+.btss-classes .bc-green {
+    color: #15965b;
+    background: #e8f8ef;
+}
+
+.btss-classes .bc-purple {
+    color: #8054d6;
+    background: #f1ebff;
+}
+
+.btss-classes .bc-orange {
+    color: #d97706;
+    background: #fff4df;
+}
+
+.btss-classes .bc-stat-card span,
+.btss-classes .bc-stat-card small {
+    display: block;
+}
+
+.btss-classes .bc-stat-card span {
+    color: var(--bc-muted);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btss-classes .bc-stat-card strong {
+    display: block;
+    margin: 5px 0;
+    color: var(--bc-text);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.btss-classes .bc-stat-card small {
+    color: #94a0b1;
+    font-size: 10px;
+}
+
+/* =========================================
+   GENERAL PANEL
+========================================= */
+
+.btss-classes .bc-panel {
+    padding: 24px;
+    background: var(--bc-white);
+    border: 1px solid var(--bc-border);
+    border-radius: 14px;
+    box-shadow: 0 3px 14px rgba(20, 35, 60, 0.035);
+}
+
+.btss-classes .bc-form-panel {
+    margin-bottom: 25px;
+}
+
+.btss-classes .bc-section-heading,
+.btss-classes .bc-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+}
+
+.btss-classes .bc-section-heading {
+    margin-bottom: 23px;
+}
+
+.btss-classes .bc-section-heading h3,
+.btss-classes .bc-list-header h3 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.btss-classes .bc-section-heading p,
+.btss-classes .bc-list-header p {
+    margin: 6px 0 0;
+    color: var(--bc-muted);
+    font-size: 13px;
+}
+
+.btss-classes .bc-icon-btn {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--bc-border);
+    border-radius: 8px;
+    background: white;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.btss-classes .bc-icon-btn:hover {
+    color: #dc2626;
+    background: #fff1f0;
+}
+
+/* =========================================
+   REGISTRATION FORM
+========================================= */
+
+.btss-classes .bc-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 19px;
+}
+
+.btss-classes .bc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.btss-classes .bc-field span,
+.btss-classes .bc-assignment label {
+    color: #344054;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.btss-classes .bc-field b {
+    color: #dc2626;
+}
+
+.btss-classes .bc-field input,
+.btss-classes .bc-field select,
+.btss-classes .bc-assignment select {
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    padding: 0 12px;
+    color: #263247;
+    background: white;
+    border: 1px solid #dce2ea;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.btss-classes .bc-field input:focus,
+.btss-classes .bc-field select:focus,
+.btss-classes .bc-assignment select:focus,
+.btss-classes .bc-search:focus-within {
+    border-color: var(--bc-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.btss-classes .bc-field input::placeholder {
+    color: #a0aaba;
+}
+
+.btss-classes .bc-form-hint {
+    margin: 16px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.btss-classes .bc-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 11px;
+    margin-top: 23px;
+    padding-top: 19px;
+    border-top: 1px solid #edf0f4;
+}
+
+/* =========================================
+   CLASS LIST HEADER AND SEARCH
+========================================= */
+
+.btss-classes .bc-list-panel {
+    margin-bottom: 25px;
+}
+
+.btss-classes .bc-list-header {
+    margin-bottom: 24px;
+}
+
+.btss-classes .bc-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: min(100%, 280px);
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid var(--bc-border);
+    border-radius: 9px;
+    color: #94a3b8;
+    transition: 0.2s ease;
+}
+
+.btss-classes .bc-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    color: var(--bc-text);
+    background: transparent;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.btss-classes .bc-search input::placeholder {
+    color: #9ba6b5;
+}
+
+/* =========================================
+   CLASS CARDS GRID
+========================================= */
+
+.btss-classes .bc-class-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 19px;
+}
+
+.btss-classes .bc-class-card {
+    min-width: 0;
+    padding: 20px;
+    background: white;
+    border: 1px solid var(--bc-border);
+    border-radius: 13px;
+    transition: 0.22s ease;
+}
+
+.btss-classes .bc-class-card:hover {
+    border-color: #c7d8f6;
+    box-shadow: 0 9px 24px rgba(30, 64, 120, 0.075);
+    transform: translateY(-3px);
+}
+
+.btss-classes .bc-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+}
+
+.btss-classes .bc-class-symbol {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    color: #2563eb;
+    background: #edf3ff;
+    border-radius: 11px;
+    font-size: 20px;
+}
+
+.btss-classes .bc-class-number {
+    padding: 6px 9px;
+    color: #64748b;
+    background: #f3f5f8;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+}
+
+.btss-classes .bc-class-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.btss-classes .bc-class-title h3 {
+    margin: 0;
+    color: #172033;
+    font-size: 17px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.btss-classes .bc-level-badge {
+    padding: 5px 8px;
+    color: #2456b4;
+    background: #edf3ff;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.btss-classes .bc-department {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 12px 0 16px;
+    color: #778397;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.btss-classes .bc-card-divider {
+    height: 1px;
+    background: #edf0f4;
+    margin-bottom: 17px;
+}
+
+/* =========================================
+   TEACHER INFORMATION
+========================================= */
+
+.btss-classes .bc-teacher-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.btss-classes .bc-teacher-avatar {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 39px;
+    height: 39px;
+    color: #7750c7;
+    background: #f1ebff;
+    border-radius: 50%;
+    font-size: 16px;
+}
+
+.btss-classes .bc-teacher-heading > div:nth-child(2) {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    gap: 3px;
+}
+
+.btss-classes .bc-teacher-heading span:not(.bc-status) {
+    color: #9aa4b3;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.btss-classes .bc-teacher-heading strong {
+    color: #263247;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.btss-classes .bc-teacher-heading small {
+    color: #8893a3;
+    font-size: 10px;
+}
+
+.btss-classes .bc-status {
+    flex-shrink: 0;
+    padding: 5px 7px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.btss-classes .bc-status-assigned {
+    color: #14804a;
+    background: #e9f9ef;
+}
+
+.btss-classes .bc-status-unassigned {
+    color: #b76b0c;
+    background: #fff4df;
+}
+
+/* =========================================
+   TEACHER ASSIGNMENT
+========================================= */
+
+.btss-classes .bc-assignment {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 19px;
+    padding: 14px;
+    background: #f8faff;
+    border: 1px solid #edf1f8;
+    border-radius: 10px;
+}
+
+.btss-classes .bc-assignment select {
+    height: 41px;
+    font-size: 12px;
+}
+
+.btss-classes .bc-change-btn {
+    min-height: 39px;
+    font-size: 11px;
+}
+
+.btss-classes .bc-selection-hint {
+    color: #98a2b3;
+    font-size: 10px;
+    text-align: center;
+}
+
+/* =========================================
+   STUDENT COUNT FOOTER
+========================================= */
+
+.btss-classes .bc-student-footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #edf0f4;
+}
+
+.btss-classes .bc-student-icon {
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    color: #168653;
+    background: #e9f8ef;
+    border-radius: 9px;
+}
+
+.btss-classes .bc-student-footer strong,
+.btss-classes .bc-student-footer span {
+    display: block;
+}
+
+.btss-classes .bc-student-footer strong {
+    color: #172033;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.btss-classes .bc-student-footer span {
+    margin-top: 2px;
+    color: #8490a1;
+    font-size: 10px;
+}
+
+/* =========================================
+   LOADING AND EMPTY STATES
+========================================= */
+
+.btss-classes .bc-loading,
+.btss-classes .bc-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    text-align: center;
+}
+
+.btss-classes .bc-loading p,
+.btss-classes .bc-empty p {
+    color: var(--bc-muted);
+    font-size: 13px;
+}
+
+.btss-classes .bc-spinner {
+    width: 30px;
+    height: 30px;
+    border: 3px solid #e5edfa;
+    border-top-color: var(--bc-primary);
+    border-radius: 50%;
+    animation: bcSpin 0.8s linear infinite;
+}
+
+@keyframes bcSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.btss-classes .bc-empty-icon {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    color: #6287c5;
+    background: #edf3ff;
+    border-radius: 16px;
+    font-size: 25px;
+}
+
+.btss-classes .bc-empty h3 {
+    margin: 15px 0 0;
+    font-size: 17px;
+}
+
+.btss-classes .bc-empty .bc-primary-btn {
+    margin-top: 12px;
+}
+
+.btss-classes .bc-results-footer {
+    padding-top: 17px;
+    margin-top: 20px;
+    border-top: 1px solid #edf0f4;
+    color: #8a95a5;
+    font-size: 11px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1150px) {
+    .btss-classes .bc-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .btss-classes .bc-class-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .btss-classes .bc-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .btss-classes .bc-page-header .bc-primary-btn {
+        width: 100%;
+    }
+
+    .btss-classes .bc-panel {
+        padding: 17px;
+    }
+
+    .btss-classes .bc-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btss-classes .bc-list-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .btss-classes .bc-search {
+        width: 100%;
+    }
+
+    .btss-classes .bc-class-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btss-classes .bc-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .btss-classes .bc-form-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    .btss-classes .bc-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btss-classes .bc-stat-card {
+        padding: 16px;
+    }
+
+    .btss-classes .bc-page-header h2 {
+        font-size: 23px;
+    }
+
+    .btss-classes .bc-class-card {
+        padding: 16px;
+    }
+
+    .btss-classes .bc-teacher-heading {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* CRUD action controls */
+.btss-classes .bc-card-actions {
+    display: flex;
+    gap: 9px;
+    margin-top: 17px;
+    padding-top: 14px;
+    border-top: 1px solid #edf0f4;
+}
+.btss-classes .bc-card-actions button {
+    flex: 1;
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 11px;
+    border: 1px solid #dce4ef;
+    border-radius: 8px;
+    color: #24456e;
+    background: #fff;
+    font-size: 11px;
+    font-weight: 750;
+}
+.btss-classes .bc-card-actions button:hover:not(:disabled) {
+    background: #eff6ff;
+    border-color: #9bbce9;
+}
+.btss-classes .bc-card-actions .ic { width: 15px; height: 15px; }
+.btss-classes .bc-card-actions .bc-danger-btn {
+    color: #b42318;
+    border-color: #f3c5c1;
+}
+.btss-classes .bc-card-actions .bc-danger-btn:hover:not(:disabled) {
+    background: #fff1f0;
+    border-color: #e9a7a1;
+}
+.btss-classes .bc-card-actions button:disabled { opacity: .55; cursor: wait; }
+.btss-classes .bc-alert-info {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+    color: #1e40af;
+    background: #eff6ff;
+    font-size: 12px;
+}
+@media (max-width: 420px) {
+    .btss-classes .bc-card-actions { flex-direction: column; }
+}
